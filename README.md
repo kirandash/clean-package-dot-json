@@ -38,7 +38,7 @@ Add `clean-package-dot-json` to the [`prepack` hook](https://docs.npmjs.com/cli/
   // ...
   scripts: {
     // ...
-    prepack: 'node ./node_modules/.bin/clean-package-dot-json',
+    prepack: 'clean-package-dot-json',
   },
 }
 ```
